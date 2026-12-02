@@ -6,7 +6,7 @@
 
 ### Websites
 
-[![Blog](https://img.shields.io/badge/Blog-2563EB?style=for-the-badge&logo=rss&logoColor=white)](https://blog.ctfdemanabu.com)
+[![Blog](https://img.shields.io/badge/Blog-2563EB?style=for-the-badge&logo=rss&logoColor=white)](https://blog.nikodehyakuen.com)
 [![Web Learning](https://img.shields.io/badge/Web_Learning-059669?style=for-the-badge&logo=rss&logoColor=white)](https://suikamin.github.io/ctf-web/)
 
 ### Socials
