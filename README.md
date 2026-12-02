@@ -16,7 +16,6 @@
 [![X](https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/nikodehyakuen)
 [![Bluesky](https://img.shields.io/badge/Bluesky-0285FF?style=for-the-badge&logo=bluesky&logoColor=white)](https://bsky.app/profile/nikodehyakuen.bsky.social)
 [![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/abubu_abe_2)
-[![Setlog](https://img.shields.io/badge/Setlog-4B5563?style=for-the-badge&logo=bookmark&logoColor=white)](https://setlog.kr/invite/1hh5t8)
 ![Email](https://img.shields.io/badge/Email-xah2677_[@]_yahoo_[dot]_co_[dot]_jp_-EA4335?style=for-the-badge&logo=gmail&logoColor=white)
 
 ### Game IDs
