@@ -1,6 +1,6 @@
 # My Links
 
-**GitHub Pages:** <https://suikamin.github.io/links/> : <https://nikodehyakuen.com>
+**GitHub Pages:** <https://suikamin.github.io/links/> <https://nikodehyakuen.com>
 
 ---
 
@@ -21,6 +21,6 @@
 
 ### Game IDs
 
-![Steam](https://img.shields.io/badge/Steam-105_211_4724-000000?style=for-the-badge&logo=steam&logoColor=white)
+![Steam](https://img.shields.io/badge/Steam-1052114724-000000?style=for-the-badge&logo=steam&logoColor=white)
 ![Riot ID](https://img.shields.io/badge/Riot_ID-LILLY_%23nik-D32936?style=for-the-badge&logo=riotgames&logoColor=white)
 ![Genshin Impact](https://img.shields.io/badge/Genshin_UID-816102747-2B3A67?style=for-the-badge&logo=sparkles&logoColor=FFD700)
