@@ -1,6 +1,6 @@
 # My Links
 
-**GitHub Pages:** <https://suikamin.github.io/links/>
+**GitHub Pages:** <https://suikamin.github.io/links/> : <https://nikodehyakuen.com>
 
 ---
 
